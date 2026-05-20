@@ -37,9 +37,8 @@ The scraped job listings will be saved to `data/postings.csv`.
 
 ```
 job-listings-scraper/
-├── main.py           # Main scraper script
-└── data/
-    └── postings.csv  # Output file (generated after running)
+├── fake_jobs.ipynb           # Main scraper script
+└──  fake_jobs.csv  # Output file (generated after running)
 ```
 
 ## What I Learned
